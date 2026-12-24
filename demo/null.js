@@ -8,5 +8,5 @@
  console.log(typeof username)
  let data;
  console.log(data)
- console.log(username == data) // loose equality check
+ console.log(username == data) // loose equality check where it does not check data type 
  console.log(username === data) // strict equality check where it checks value and data type too
