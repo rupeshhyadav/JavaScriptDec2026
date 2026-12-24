@@ -6,7 +6,7 @@ if("rupesh"){
     console.log("hello");
 }
 
-/* falsy values - empty string, 0, -0, null, undefined, On(bigint),false,NAN */
+/* falsy values - empty string, 0, -0, null, undefined, On(bigint 0),false,NAN */
 
 console.log(Boolean(0));
 console.log(Boolean(9));
