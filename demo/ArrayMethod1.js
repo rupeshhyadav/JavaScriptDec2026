@@ -23,6 +23,8 @@ console.log(usernames)
 let isExist = usernames.includes("qaq");
 console.log(isExist)
 
+let reversedUsernames = usernames.reverse();
+console.log(reversedUsernames);
 /* push - add new element at the last and returns new length
    pop - removes element from the last and returns the array
    shift - removes the element at the first and returns the array
