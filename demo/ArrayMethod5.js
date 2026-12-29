@@ -1,3 +1,4 @@
+// reduce is used for accumulation using a call back function resulting in a single output value
 let marks = [10, 30, 20, 100, 34]
 let result = marks.reduce(function (acc, num) {
     return acc = acc + num;
